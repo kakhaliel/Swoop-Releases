@@ -1,5 +1,9 @@
 # What's new in Swoop
 
+## v0.6.2 — 2026-12-01
+
+- Fixed: after the launch animation, the bar at the top of the window (title, buttons, search) showed in a brownish tint with a line under it. It's black like the rest of the window again.
+
 ## v0.6.1 — 2026-12-01
 
 - Fixed: Swoop could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If your Swoop says it's up to date, download this version once by hand; later versions will arrive on their own.
