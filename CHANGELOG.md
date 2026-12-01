@@ -1,5 +1,9 @@
 # What's new in Swoop
 
+## v0.6.1 — 2026-12-01
+
+- Fixed: Swoop could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If your Swoop says it's up to date, download this version once by hand; later versions will arrive on their own.
+
 ## v0.6.0 — 2026-11-25
 
 - New: a launch animation. When you open Swoop, a pixel arrow drops into the tray and the gull rises out of it, then the window appears. It takes about a second, a click skips it, and it doesn't play when Swoop opens for a link or at login, or right after an update. Turn it off in Settings → Appearance → Animation at launch.
