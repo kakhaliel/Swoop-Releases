@@ -1,5 +1,9 @@
 # What's new in Swoop
 
+## v0.6.3 — 2026-12-08
+
+- Maintenance release: no changes you'll notice.
+
 ## v0.6.2 — 2026-12-01
 
 - Fixed: after the launch animation, the bar at the top of the window (title, buttons, search) showed in a brownish tint with a line under it. It's black like the rest of the window again.
